@@ -1,15 +1,16 @@
 // ─── Scroll reveal animation ───
 const revealEls = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-        if (entry.isIntersecting) {
-            // Stagger siblings
-            const siblings = entry.target.parentElement.querySelectorAll('.reveal');
-            siblings.forEach((el, idx) => {
-                setTimeout(() => el.classList.add('visible'), idx * 80);
-            });
-            observer.unobserve(entry.target);
-        }
+    // Stagger only the siblings that scrolled into view together, so elements
+    // further down the page keep their animation until they are reached.
+    const shownPerParent = new Map();
+    entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const idx = shownPerParent.get(el.parentElement) || 0;
+        shownPerParent.set(el.parentElement, idx + 1);
+        setTimeout(() => el.classList.add('visible'), idx * 80);
+        observer.unobserve(el);
     });
 }, { threshold: 0.12 });
 

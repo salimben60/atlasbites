@@ -36,8 +36,9 @@
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://www.googletagmanager.com">
 
-    <!-- Prioritize the hero background image (LCP element) -->
-    <link rel="preload" as="image" href="assets/truckPic.webp">
+    <!-- Prioritize the hero background image (LCP element); breakpoint matches .hero in style.css -->
+    <link rel="preload" as="image" href="assets/truckPic-mobile.webp" media="(max-width: 768px)">
+    <link rel="preload" as="image" href="assets/truckPic.webp" media="not all and (max-width: 768px)">
 
     <script type="application/ld+json">
     {
@@ -241,6 +242,9 @@
             background: #1a1208 url('assets/truckPic.webp') center/cover no-repeat;
             min-height: 92vh; display: flex; align-items: center; justify-content: center;
             text-align: center; position: relative; padding: 120px 20px 80px; color: #fff;
+        }
+        @media (max-width: 768px) {
+            .hero { background-image: url('assets/truckPic-mobile.webp'); }
         }
         .hero::before {
             content: ''; position: absolute; inset: 0;
