@@ -33,7 +33,6 @@
     <!-- Connection warm-up for third-party origins used below -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://www.googletagmanager.com">
 
     <!-- Prioritize the hero background image (LCP element) -->
@@ -237,6 +236,7 @@
             --charcoal:#2c2416; --sand: #F5EDD8; --sand-mid:#EDE0C4;
             --cream: #FDFAF4; --gold: #D4A03A; --text: #3a2e1e; --muted: #7a6e5e;
         }
+        body { margin: 0; }
         .hero {
             background: #1a1208 url('assets/truckPic.webp') center/cover no-repeat;
             min-height: 92vh; display: flex; align-items: center; justify-content: center;
@@ -276,7 +276,7 @@
     <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="assets/logo/navbar-icon-v2.webp" alt="" width="36" height="36" class="navbar-brand-icon">
+                <img src="assets/logo/navbar-icon.webp" alt="" width="36" height="36" class="navbar-brand-icon">
                 Atlas Bites
             </a>
             <button class="navbar-toggler" type="button"
