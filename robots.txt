@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.atlasbitesfoodtruck.com/sitemap.xml
+Sitemap: https://atlasbitesfoodtruck.com/sitemap.xml

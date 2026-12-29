@@ -3,7 +3,7 @@
 
   <!-- ─── MAIN PAGE ─── -->
   <url>
-    <loc>https://www.atlasbitesfoodtruck.com/</loc>
+    <loc>https://atlasbitesfoodtruck.com/</loc>
     <lastmod>2026-03-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -11,7 +11,7 @@
 
   <!-- ─── MENU PDF ─── -->
   <url>
-    <loc>https://www.atlasbitesfoodtruck.com/assets/AtlasBitesMenu.pdf</loc>
+    <loc>https://atlasbitesfoodtruck.com/assets/AtlasBitesMenu.pdf</loc>
     <lastmod>2026-03-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
